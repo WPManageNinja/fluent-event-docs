@@ -1,40 +1,42 @@
 ---
 title: Install and Activate FluentEvent
-description: Install FluentCommunity and FluentEvent, activate both plugins and find the FluentEvent menu in WordPress.
+description: Check the requirements, install and activate FluentEvent, and find its menu in WordPress.
 ---
 
 # Install and Activate FluentEvent
 
-**FluentEvent** is a WordPress plugin that runs on top of FluentCommunity. Install FluentCommunity first, then add FluentEvent.
+**FluentEvent** is a WordPress plugin that works on its own. If you also use FluentCommunity, you can connect the two after you install it.
 
 ## Checking the Requirements
 
-- WordPress 6.7 or newer and PHP 7.4 or newer.
-- [FluentCommunity](https://wordpress.org/plugins/fluent-community/) 2.14.0 or newer, installed and active. The free version is enough. Older versions do not have the FluentEvent settings the community side needs.
+- WordPress 6.9 or newer.
+- PHP 7.4 or newer.
+- Optional: [FluentCommunity](https://wordpress.org/plugins/fluent-community/) 2.14.0 or newer, to show events in a community. The free version is enough.
 
-## Installing FluentEvent
+## Installing the Plugin Zip
 
-1. Go to **Plugins** › **Add New Plugin** and search for **FluentEvent**, or click **Upload Plugin** and choose the plugin zip.
-2. Click **Install Now**.
-3. Click **Activate**.
+1. Download FluentEvent from [fluentevent.com](https://fluentevent.com/).
+2. In WordPress, go to **Plugins** › **Add New Plugin** and click **Upload Plugin**.
+3. Choose the plugin zip and click **Install Now**.
+4. Click **Activate Plugin**.
 
-![The WordPress Plugins screen with FluentEvent listed next to FluentCommunity](/images/getting-started/install-activate/1.-Plugins-Screen.webp)
-
-::: warning
-Without FluentCommunity, the community features (posting events, the feed and the portal Events page) do not load. Activate FluentCommunity before FluentEvent.
-:::
+![The WordPress Plugins screen with FluentEvent active](/images/getting-started/install-activate/1.-Plugins-Screen.webp)
 
 ## Opening FluentEvent in the WordPress Admin
 
-After activation, a **FluentEvent** item appears in the WordPress admin menu. Its sub-menu has **Dashboard**, **Add New Event**, **Calendars**, **Events** and **Settings**.
+After activation, a **FluentEvent** item appears in the WordPress admin menu. Its sub-menu has **Dashboard**, **Add New Event**, **Calendars**, **Events**, **Venues** and **Settings**. Only site administrators see it.
 
-![The FluentEvent item in the WordPress admin menu with its sub-menu expanded](/images/getting-started/install-activate/2.-FluentEvent-Menu.webp)
+![The FluentEvent item in the WordPress admin menu with its sub-menu](/images/getting-started/install-activate/2.-FluentEvent-Menu.webp)
 
-Open **FluentEvent** › **Dashboard** to see the overview. Only site administrators see this menu.
+Continue with [Create your first event](/create-your-first-event).
 
-## Turning On FluentEvent in Your Community
+## Connecting FluentEvent to Your Community
 
-To show events to your members, also turn on FluentEvent in FluentCommunity. See [Enable FluentEvent in FluentCommunity](/enable-fluent-event-in-fluentcommunity). Then continue with [Create your first event](/create-your-first-event).
+To show events to the members of a FluentCommunity portal, turn FluentEvent on there too. See [Enable FluentEvent in FluentCommunity](/enable-fluent-event-in-fluentcommunity).
+
+## Keeping FluentEvent Up to Date
+
+New versions appear on the WordPress **Plugins** screen like any other plugin update. Click **Update now** when one is available. The [changelog](/change-log) lists what is new.
 
 ## What Happens When You Delete the Plugin
 

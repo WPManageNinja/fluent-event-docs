@@ -1,14 +1,13 @@
 ---
 title: FluentEvent Admin Overview
-description: A tour of the FluentEvent admin screens and where to find events, calendars, guests and settings.
+description: A tour of the FluentEvent admin screens and where to find events, calendars, venues, guests and settings.
 ---
 
 # FluentEvent Admin Overview
 
-The **FluentEvent** admin has four areas. **Dashboard**, **Calendars** and **Events** sit in the bar at the top of the screen, and **Settings** is a menu on the right, next to the color theme icon.
+The bar at the top of the **FluentEvent** admin leads to four areas. **Dashboard**, **Calendars** and **Events** sit on the left, and **Settings** is a menu on the right, next to the color theme icon.
 
-You can also open them from the **FluentEvent** sub-menu in the WordPress menu, which adds an **Add New Event** shortcut.
-
+You can also open them from the **FluentEvent** sub-menu in the WordPress menu. It adds an **Add New Event** shortcut and **Venues**, the list of your saved places. See [Manage venues](/manage-venues).
 
 1. **Dashboard**: Totals for events and guests, a guest trends chart, ongoing and upcoming events, and your top events. See [Dashboard and guest stats](/admin-dashboard-and-guest-stats).
 2. **Calendars**: The calendars that hold your events. The list groups your **Own calendars** and the **FluentCommunity Spaces** calendars that FluentEvent creates for discussion spaces. See [Calendars overview](/calendars-overview).
@@ -23,6 +22,8 @@ You can also open them from the **FluentEvent** sub-menu in the WordPress menu, 
 | --- | --- |
 | Add an event | **Events** › **Add Event** |
 | See who is coming | **Events** › open an event › **Guests** tab |
+| Add a saved place | WordPress menu: **FluentEvent** › **Venues** › **Add Venue** |
+| Copy an event | **Events** › open an event › **Clone Event** |
 | Check a guest in | An event's **Guests** tab, change the guest's status |
 | Add a calendar | **Calendars** › **Create Calendar** |
 | Change reminder timing | **Settings** › **Email Notifications** |
