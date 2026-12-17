@@ -5,25 +5,27 @@ description: Turn on FluentEvent in FluentCommunity so members can see events, t
 
 # Enable FluentEvent in FluentCommunity
 
-**FluentEvent** adds nothing to your community portal until you turn it on in FluentCommunity. Until then, the FluentEvent admin works, but members cannot see events, the **Events** page or the **Events** tab in spaces, and you cannot post events from the portal.
+If you run a [FluentCommunity](https://wordpress.org/plugins/fluent-community/) portal, you can show events inside it. **FluentEvent** adds nothing to your portal until you turn it on there. Until then, members cannot see the **Events** page or the **Events** tab in spaces, and you cannot post events from the portal.
+
+You do not need this page if your site has no community. FluentEvent works on its own.
 
 ## Before You Turn It On
 
 - Install and activate both plugins. See [Install and activate FluentEvent](/install-and-activate-fluent-event).
 - Log in as a site administrator.
-- Use FluentCommunity 2.14.0 or newer. That version adds a **FluentEvent** card to its features list. If you do not see the card, update FluentCommunity.
+- Use FluentCommunity 2.14.0 or newer. The menu names on this page come from version 2.18.0, and older versions word some of them differently.
 
 ## Opening the FluentEvent Settings
 
-1. In the community portal, open **Portal Settings** and choose **Features & Addons**.
-2. Scroll to **Recommended Plugins and Addons**.
-3. Find **FluentEvent** and click **View Settings**.
+1. In the community portal, click **Settings** at the bottom of the sidebar.
+2. Under **Add-ons**, choose **Features and add-ons**.
+3. Scroll to **Fluent plugins**, find **FluentEvent** and click **View Settings**.
 
-The card shows an **Installed** badge when the plugin is active. It reads "Publish events as posts in your discussion spaces and collect RSVPs and registrations."
+The card shows an **Installed** badge when the plugin is active.
 
-![The FluentEvent card in Features and Addons with an arrow pointing to View Settings](/images/getting-started/enable-fluent-event/1.-FluentEvent-Feature-Card.webp)
+![The FluentEvent card in Features and add-ons with an arrow pointing to View Settings](/images/getting-started/enable-fluent-event/1.-FluentEvent-Feature-Card.webp)
 
-## Enabling FluentEvent
+## Enabling the Community Side of FluentEvent
 
 The **FluentEvent Settings** panel opens on the right.
 
@@ -35,19 +37,12 @@ The slug is used for the community events pages and the **Events** tab in spaces
 
 ![The FluentEvent Settings panel with Enable FluentEvent ticked and the Events URL slug field](/images/getting-started/enable-fluent-event/2.-FluentEvent-Settings-Drawer.webp)
 
-The panel also has an **Open Admin** button next to the note "Manage calendars, events and guests in the FluentEvent admin."
+The panel also has an **Open Admin** button that takes you to the FluentEvent admin.
 
-## Finishing the Setup
+## Finishing the Community Setup
 
-After you enable FluentEvent, the panel shows **Next steps**:
-
-1. Turn on **Events** in **Menu Settings**, so the link shows in the portal menu.
-2. Turn on **Events** under **Space Settings** › **Menu**, so each space shows its own **Events** tab.
-3. Use **Create Event** in the feed or the space menu to post your first event.
-
-FluentCommunity words the third step as "Use “Create Event” in the feed or space ••• menu". In the portal, the menu item and the button on the Events page both read **Create new event**.
-
-See [Turn on Events in your community](/turn-on-events-in-your-community) for the first two steps and [Create an event from the community portal](/create-an-event-from-the-community-composer) for the third.
+1. Show the **Events** link in the portal menu and the **Events** tab in your spaces. See [Turn on Events in your community](/turn-on-events-in-your-community).
+2. Post your first event. See [Create an event from the community portal](/create-an-event-from-the-community-composer).
 
 ## Turning FluentEvent Off Again
 
