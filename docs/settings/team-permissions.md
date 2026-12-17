@@ -5,24 +5,25 @@ description: See who can create events, manage guests and open the FluentEvent a
 
 # Who Can Manage Events
 
-In version 1.0.0, the **FluentEvent** admin is for site administrators only. Members and visitors can take part in events but cannot manage them.
+The **FluentEvent** admin is for site administrators only. Members and visitors can take part in events but cannot manage them. FluentEvent has no setting that gives other roles access.
 
 ## What Administrators Can Do
 
 Users with the WordPress administrator role can:
 
-- Create, edit and delete events and calendars.
-- Add, edit, check in and remove guests.
+- Create, edit, clone and delete events, calendars and venues.
+- Add, edit, check in, cancel and remove guests.
+- Give waitlisted guests a seat.
 - Change settings and email notifications.
-- Post events from the FluentCommunity **Create new event** page.
+- Post events from the FluentCommunity **Create Event** page.
 
 ## What Members Can Do
 
-Logged-in FluentCommunity members can:
+Logged-in members can:
 
-- Browse events in the feed, on the Events page and in a space.
-- RSVP **Going** or **Not going** to RSVP events.
-- Register for Open events.
+- Browse events in the community feed, on the Events page and in a space, if you use FluentCommunity.
+- Answer **Going** or **Not going** to RSVP events, and change the answer.
+- Register for Open events, and join or leave a waitlist.
 
 Members cannot create events.
 

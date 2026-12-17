@@ -18,15 +18,15 @@ Only events that have a public page appear. See [Public events pages](/public-ev
 
 Add `[fluent_events]` to a page, post or widget. The shortcode accepts these options:
 
-- **calendar**: Show one calendar, using its slug, for example `calendar="workshops-training"`.
+- **calendar**: Start with one calendar, using its slug, for example `calendar="workshops-training"`. Visitors can switch to another unless you hide the calendar chips.
 - **view**: Start in `cards`, `timeline` or `calendar`.
 - **filter**: Start with `upcoming`, `all` or `past`. The default is `upcoming`.
-- **view_switch**: Use `no` to hide the view icons. The default follows **Disable view change option** in [General settings](/general-settings).
-- **show_calendars**: Use `no` to hide the calendar chips.
+- **view_switch**: Use `no` to hide the view icons. The default follows **Disable View Change Option** in [General settings](/general-settings).
+- **show_calendars**: Use `no` to hide the calendar chips. With a **calendar** set, the list then stays on that calendar.
 
-For example, `[fluent_events calendar="workshops-training" view="cards"]` shows only the workshops, as cards. When you leave **view** out, the list uses the default view from General settings.
+For example, `[fluent_events calendar="workshops-training" view="cards"]` opens the list on the workshops, as cards. When you leave **view** out, the list uses the default view from General settings.
 
-![A page with the events shortcode showing only the Workshops and Training calendar as cards](/images/settings/show-events/1.-Events-List-Shortcode.webp)
+![A page with the events shortcode showing the Workshops and Training calendar as cards](/images/settings/show-events/1.-Events-List-Shortcode.webp)
 
 To make a ready-made page, choose or create an **All Events Page** in **FluentEvent** › **Settings** › **General** › **Public Pages**. FluentEvent adds the events list to a page it creates, and shows the shortcode with a **Copy shortcode** button. If the page you pick has no shortcode or block yet, a warning tells you.
 
@@ -46,7 +46,9 @@ In the editor the block shows sample events with the note "Sample events: the pa
 
 ## Showing One Event
 
-Add `[fluent_event event="event-slug"]`, using the event's slug, which is the last part of its public address. Or add the **FluentEvent Single Event** block and choose the event under **Select an event**.
+Add `[fluent_event event="event-slug"]`, using the event's slug, which is the last part of its public address. The **Share** window of an event gives you the shortcode ready to copy. See [Clone and share an event](/clone-and-share-an-event).
+
+Or add the **FluentEvent Single Event** block and choose the event under **Select an event**.
 
 The event shows its details and the registration button, so visitors can register without leaving your page.
 

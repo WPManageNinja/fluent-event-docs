@@ -32,7 +32,7 @@ The **Single Event** template is built from one block for each piece of the page
 - **Event Meta**: The date, time and place.
 - **Event Calendar**: A link to the event's calendar.
 - **Event Description**: The description, under **About This Event**.
-- **Event Registration**: The box with the date in both timezones, the registration button, the guest count and the venue.
+- **Event Registration**: The box with the date and time, the registration button, the guest count, the spots left and the venue.
 
 The default layout puts the cover on top, the title, meta, calendar and description in a wide column and the registration box in a narrow column beside it. Drop a block you do not need, or move the registration box above the description. Open **List View** to see the blocks as a tree and select any of them.
 
@@ -46,7 +46,7 @@ The **Events Archive** template holds the **FluentEvent List** block. Select it 
 
 A classic theme has no Site Editor, so FluentEvent shows its pages inside your theme's header and footer. Style them with your theme's CSS.
 
-If your theme has its own template for events, for example `single-fe_event.php` or `archive-fe_event.php`, WordPress uses that template instead.
+If your theme has its own template for events, for example `single-fevent_event.php` or `archive-fevent_event.php`, WordPress uses that template instead.
 
 ## What Visitors Can Never See
 
