@@ -1,38 +1,45 @@
 ---
-title: Confirmation and Cancellation Emails
-description: Learn when guests receive a registration confirmation or a cancellation notice and how to turn each email on or off.
+title: Confirmation, Waitlist and Cancellation Emails
+description: Learn when guests receive a registration confirmation, a waitlist notice or a cancellation notice and how to turn each email on or off.
 ---
 
-# Confirmation and Cancellation Emails
+# Confirmation, Waitlist and Cancellation Emails
 
-These two emails tell guests their registration was recorded or removed. Switch them on or off in **FluentEvent** › **Settings** › **Email Notifications** under **Registration**.
+These three emails tell guests what happened to their registration. Switch them on or off in **FluentEvent** › **Settings** › **Email Notifications** under **Registration**.
 
-![The Registration section with the Confirmation email and Cancellation email switches](/images/emails/confirm-cancel/1.-Registration-Email-Toggles.webp)
+![The Registration section with the confirmation, cancellation and waitlist switches](/images/emails/confirm-cancel/1.-Registration-Email-Toggles.webp)
 
 ## Turning On the Confirmation Email
 
-Turn on **Confirmation email** to email guests when they register for an event.
+Turn on **Confirmation Email** to email guests when they register for an event.
 
-- **When it is sent**: when a guest's status becomes **Going**, for example when a member RSVPs Going, a visitor registers for an Open event, or you add a guest and tick **Send confirmation email**.
+- **When it is sent**: when a guest registers or answers **Going**. When you add a guest or move one to **Going** yourself, it is sent only if you tick **Send Confirmation Email**.
 - **Subject**: "You are registered for" followed by the event name.
-- **Not sent** for draft events.
+
+## Turning On the Waitlist Email
+
+Turn on **Waitlist Email** to email guests who join the waitlist of a full event. See [Event capacity and waitlist](/capacity-and-waitlist).
+
+- **When it is sent**: when a guest joins the waitlist. When you set a guest to **Waitlisted** yourself, it is sent only if you tick **Send Waitlist Email**.
+- **Subject**: "You're on the waitlist for" followed by the event name.
+
+The email says the host will let the guest know if a spot opens up. It does not include the online URL.
+
+![The Email Preview window showing the waitlist email subject and message](/images/emails/confirm-cancel/3.-Waitlist-Email-Preview.webp)
 
 ## Turning On the Cancellation Email
 
-Turn on **Cancellation email** to email guests when they cancel or when an admin cancels their registration.
+Turn on **Cancellation Email** to email guests whose place is given up.
 
-- **When it is sent**: when a guest who was Going or Checked In becomes **Not Going** or **Cancelled**.
+- **When it is sent**: when a guest who was going changes to **Not going**. When you cancel or delete a guest yourself, it is sent only if you tick **Send Cancellation Email**.
 - **Subject**: "Your registration for" the event name "is cancelled".
-- **Not sent** for draft events.
 
-Click the eye icon next to **Cancellation email** to see it. The preview uses sample details.
+Click the eye icon next to **Cancellation Email** to see it. The preview uses sample details.
 
 ![The Email Preview window showing the cancellation email subject and message](/images/emails/confirm-cancel/2.-Cancellation-Email-Preview.webp)
 
-## What Each Email Contains
+## What Each Registration Email Contains
 
-Each email greets the guest and states the event name, date and time in the event's timezone. It ends with your email footer. Set the sender and footer in [Email sender settings](/email-sender-settings).
+Each email greets the guest and states the event name, date and time in the event's timezone. The confirmation also says how to attend: the venue with a map link, the online URL, or both for a hybrid event. Every email ends with your footer, which you set in [Email sender settings](/email-sender-settings).
 
-Click the eye icon next to a switch to preview the email. See [Email notifications overview](/email-notifications-overview).
-
-Click **Save Settings** to keep your changes.
+None of these emails is sent for a **Draft** event. Click **Save Settings** to keep your changes.

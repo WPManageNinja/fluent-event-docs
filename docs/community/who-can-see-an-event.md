@@ -7,19 +7,19 @@ description: Learn which members and visitors can see an event in the community,
 
 An event post follows the same visibility rules as any FluentCommunity post. FluentEvent adds no separate permissions on the community side, so who sees an event depends on where you posted it.
 
-## Events in a space
+## Events Posted in a Space
 
 Members who can view posts in the space can see its events in the feed, on the **Events** page and on the event page.
 
 - In a **public** space, visitors who are not logged in can see events only if your portal allows public access.
 - In a **private** space, only members of that space see the events.
-- Members never see events from spaces they cannot access.
+- Members never see events from spaces they cannot access, in the list, in a space or in the portal search.
 
-## Community-wide events
+## Community-Wide Events
 
 An event posted without a space is open to every logged-in member. Visitors see it only if your portal allows public access.
 
-## When an event is hidden
+## When an Event Is Hidden
 
 An event does not show to anyone in the community when:
 
@@ -29,13 +29,13 @@ An event does not show to anyone in the community when:
 
 Anyone who opens the link to a hidden event sees the not-found page. The page does not say whether the event exists.
 
-## Public pages
+## Events on Public Pages
 
 The community rules above apply inside FluentCommunity. Separately, a **Public** or **Unlisted** event in a **Public** calendar also has a public page on your site that anyone can open. See [Public events pages](/public-events-pages).
 
-## Meeting links
+## Access to the Online URL
 
-Seeing an event does not show the meeting link. On RSVP and Open events, only registered guests see it. See [Meeting link visibility](/meeting-link-visibility).
+Seeing an event does not show its online URL. On RSVP and Open events, only registered guests see it. See [Meeting link visibility](/meeting-link-visibility).
 
 ::: tip
 To hide an event for now without losing its guests, set its status to **Draft** in the admin. The guests are kept.

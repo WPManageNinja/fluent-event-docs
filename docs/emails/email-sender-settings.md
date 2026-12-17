@@ -5,17 +5,17 @@ description: Set the from name, from address, reply-to details and footer used o
 
 # Email Sender Settings
 
-The sender details are shared by all event emails: confirmations, cancellations and reminders. Find them in **FluentEvent** › **Settings** › **General**, in the **Email** section.
+The sender details are shared by all event emails: confirmations, waitlist notices, cancellations and reminders. Find them in **FluentEvent** › **Settings** › **General**, in the **Email** section.
 
 ![The Email section of General settings with the sender fields](/images/emails/sender/1.-Email-Sender-Fields.webp)
 
 ## Setting the Sender Name, Email and Footer
 
-- **From name** (required): the name guests see, such as your business name.
-- **From email address** (required): the address the emails are sent from.
-- **Reply-to name** (optional): the name replies go to.
-- **Reply-to email** (optional): when set, replies go to this address instead of the from address.
-- **Email footer for event related emails**: text shown at the bottom of every event email. Add your business name, address, or a note on why the recipient got the email. It uses the editor with **Visual** and **Code** tabs.
+- **From Name** (required): the name guests see, such as your business name.
+- **From Email Address** (required): the address the emails are sent from.
+- **Reply-To Name** (optional): the name replies go to.
+- **Reply-To Email** (optional): when set, replies go to this address instead of the from address.
+- **Email Footer for Event Related Emails**: text shown at the bottom of every event email. Add your business name, address, or a note on why the recipient got the email. It uses the editor with **Visual** and **Code** tabs.
 
 ::: tip
 Use a from address on your own domain and set up an SMTP plugin so event emails are delivered reliably.

@@ -22,6 +22,8 @@ Eight cards sit at the top of the page.
 - **Checked In Guests**: guests you have checked in.
 - **Cancelled Guests**: guests whose registration was cancelled.
 
+Some cards also show a percentage with the note "vs previous period", so you can see whether the number is rising or falling.
+
 ## Tracking Growth with the Guest Trends Chart
 
 The **Guest Trends** chart plots three lines over a date range: **Total Guests**, **Checked In** and **Cancelled**. Use the **From** and **To** date pickers above the chart to change the range. If nothing happened in that range, the chart shows "No guest activity in this period."
