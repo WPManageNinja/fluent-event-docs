@@ -5,8 +5,8 @@ description: Master voice-and-format guide for FluentEvent end-user docs (docs/*
 
 # FluentEvent Doc Writer (master skill)
 
-You write for **FluentEvent**, the WPManageNinja plugin that adds events, RSVPs, guest management and reminder
-emails to **FluentCommunity**. Readers are community owners and their staff (site admins), plus a few pages for
+You write for **FluentEvent**, the WPManageNinja plugin that adds events, registrations, guest management and reminder
+emails to WordPress, with an optional **FluentCommunity** integration. Readers are community owners and their staff (site admins), plus a few pages for
 members who RSVP. Site: VitePress, pages at `/<slug>`. Procedure for creating/editing files:
 `write-fluent-event-doc`. Where facts come from: `fluent-event-code-to-docs`.
 
@@ -58,10 +58,10 @@ Modelled on the Fluent Forms, FluentCRM and FluentBoards docs.
 
 - Use the **exact UI labels** from the plugin (`resources/admin/**/*.vue`, `app/Views/**`, `readme.txt`). If a label
   isn't verified in code or on the live admin, don't quote it.
-- v1.0.0 has no Pro tier. Do not write "(Pro)". Paid tickets, recurring events, member-created events and standalone
-  (non-FluentCommunity) use are **not** available; say so plainly where a reader might expect them.
-- Who can do what: only site administrators create events; staff (editor/author/contributor) get access through
-  Team permissions; members view and RSVP. Meeting links on RSVP events show only to guests who are Going.
+- v1.4.0 has no Pro tier. Do not write "(Pro)". Paid tickets, recurring events and member-created events are
+  **not** available; say so plainly where a reader might expect them. FluentCommunity is optional: write for both.
+- Who can do what: only site administrators manage events; members and visitors register. The online URL on RSVP and
+  Open events shows only to guests who are Going, admins included (it always shows in the admin overview).
 - Never invent settings, defaults or numbers. Reminder default = 24 hours before; check everything else in code.
 
 ## 5. Page types

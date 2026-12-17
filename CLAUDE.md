@@ -1,7 +1,7 @@
 # CLAUDE.md — FluentEvent User Documentation
 
-End-user documentation for **FluentEvent** (by WPManageNinja): community events, RSVPs, guest management
-and reminder emails for **FluentCommunity**. Built with **VitePress 1.6+** / **Vue 3.5**, cloned from the
+End-user documentation for **FluentEvent** (by WPManageNinja): events, registrations, guest management
+and reminder emails for WordPress and **FluentCommunity**. Built with **VitePress 1.6+** / **Vue 3.5**, cloned from the
 Ninja Tables docs scaffold (same theme, same screenshot pipeline).
 
 ## Commands
@@ -20,16 +20,21 @@ five image checks in *Images → Verifying images* below.
 
 ## The plugin (source of truth)
 
-- Plugin code (READ-ONLY): `~/Local Sites/test/app/public/wp-content/plugins/fluent-event` (v1.0.0).
+- Plugin code (READ-ONLY): `~/Local Sites/test/app/public/wp-content/plugins/fluent-event` (v1.4.0).
   Never edit it. `readme.txt` there is the feature/changelog source. Admin SPA = `resources/admin/` (Vue 3 +
   Element Plus), REST = `app/Http/Routes` + `app/Http/Controllers`, emails = `app/Views/emails`,
   FluentCommunity integration = `Modules/FluentCommunity` + `resources/fcom-portal`.
-- Requires **FluentCommunity** (free is enough). Events are FluentCommunity posts in discussion spaces; each
-  space has one **calendar**. Only site administrators (and staff granted permission) manage events.
+- **FluentCommunity is optional** (checked in 1.4.0; WordPress 6.9+, PHP 7.4+). Admin-created events live in own calendars with
+  public pages; events posted from the portal are FluentCommunity posts in discussion spaces, and each space gets one
+  **calendar**. Only site administrators manage events.
+- The community side must be on in FluentCommunity (**Settings** › **Features and add-ons** › **FluentEvent**). It is **off** on the local
+  site: turn it on for portal shots and restore it after.
 - Local site: `http://localhost:10023` (Local "test" site, login `admin` / `admin`). It already has demo
   data (calendars, events, guests). Admin app: `/wp-admin/admin.php?page=fluent-event#/<route>`.
+- Sample records for shots (venues, hybrid, capacity, waitlist): `node scripts/screenshots/sample-data.cjs create`, then
+  `clean` when done. The admin plans use its event ids (12 to 15): check them after a fresh `create`.
 - Admin routes: `/` dashboard · `/events` · `/events/new` · `/events/:id` (detail + guests) · `/events/:id/edit`
-  · `/calendars` · `/calendars/new` · `/calendars/:id` · `/calendars/:id/edit` · `/settings/general` ·
+  · `/calendars` · `/calendars/new` · `/calendars/:id` · `/calendars/:id/edit` · `/venues` · `/settings/general` ·
   `/settings/email-notifications`.
 - Feature map and doc coverage: `.claude/plugin-memory/CATALOG.md`.
 
@@ -95,7 +100,7 @@ Then `pkill -f "vitepress preview"; npm run docs:build && npm run docs:preview` 
 3. `##` / `###` only. Bullets for options, numbered lists only for ordered steps.
 4. Exact UI labels in bold; UI paths joined with ` › ` (`**FluentEvent** › **Events**`).
 5. Second person, present tense, short sentences. No em dashes (`—`), no sign-offs, no support boilerplate.
-6. FluentEvent has no Free/Pro split in v1.0.0: do not write "(Pro)". Features not in this version (paid
+6. FluentEvent has no Free/Pro split (checked in v1.4.0): do not write "(Pro)". Features not in this version (paid
    tickets, recurring events, member-created events) are stated as not available, never promised.
 7. At most one `::: tip` / `::: warning` per page.
 

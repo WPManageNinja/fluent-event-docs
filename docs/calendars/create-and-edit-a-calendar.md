@@ -5,7 +5,7 @@ description: Create a calendar with a title, slug, color and visibility, and edi
 
 # Create and Edit a Calendar
 
-Create a calendar when you need another group for events, for example one for workshops and one for webinars. Space calendars are created for you, and you can edit them like any other.
+Create a calendar when you need another group for events, for example one for workshops and one for webinars. If you use FluentCommunity, space calendars are created for you, and you can edit them like any other.
 
 ## Creating a New Calendar
 
@@ -55,17 +55,17 @@ The edit form says "Update the calendar details. Events already in it are not af
 
 ![The Edit Calendar form for the Events and Meetups calendar](/images/calendars/create-edit/4.-Edit-Calendar-Form.webp)
 
-You can also change a calendar's visibility from the list. Click the status tag on its row and choose a new status. See [Calendars overview](/calendars-overview).
+You can also change a calendar's visibility from the list. Click the status tag on its row and choose a new status.
 
 ## Changing a Calendar's Slug
 
 The slug is locked when you edit, because links to the calendar use it.
 
 1. Click **Change** next to the slug.
-2. Read the message and click **Change slug** to confirm.
+2. Read the message and click **Change Slug** to confirm.
 3. Enter the new slug and click **Update Calendar**.
 
-![The Change slug confirmation asking whether to change the slug of the calendar](/images/calendars/create-edit/5.-Change-Slug-Dialog.webp)
+![The Change Slug confirmation asking whether to change the slug of the calendar](/images/calendars/create-edit/5.-Change-Slug-Dialog.webp)
 
 ::: warning
 Changing the slug later breaks existing links to the calendar.

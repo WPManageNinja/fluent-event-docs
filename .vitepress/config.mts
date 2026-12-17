@@ -35,7 +35,7 @@ function featuredImageFor(relativePath: string): string {
 
 export default defineConfig({
   title: "FluentEvent",
-  description: "Community events, RSVPs and reminders for FluentCommunity.",
+  description: "Events, registrations and reminders for WordPress and FluentCommunity.",
   cleanUrls: true,
   // Serve docs/<category>/<slug>.md at /<slug>: the category folder is hidden from the URL
   rewrites: {
@@ -127,8 +127,11 @@ export default defineConfig({
           { text: 'Create an event (admin)', link: '/create-an-event-from-the-admin' },
           { text: 'Event details & settings', link: '/event-details-and-settings' },
           { text: 'RSVP and Open modes', link: '/event-entry-modes-rsvp-and-open' },
+          { text: 'Capacity & waitlist', link: '/capacity-and-waitlist' },
+          { text: 'Venues', link: '/manage-venues' },
           { text: 'Events list & views', link: '/manage-events-list-views' },
-          { text: 'Edit or delete an event', link: '/edit-or-delete-an-event' }
+          { text: 'Edit or delete an event', link: '/edit-or-delete-an-event' },
+          { text: 'Clone & share an event', link: '/clone-and-share-an-event' }
         ]
       },
       {
@@ -186,7 +189,7 @@ export default defineConfig({
         collapsed: true,
         items: [
           { text: 'Email overview', link: '/email-notifications-overview' },
-          { text: 'Confirmation & cancellation', link: '/confirmation-and-cancellation-emails' },
+          { text: 'Confirmation, waitlist & cancellation', link: '/confirmation-and-cancellation-emails' },
           { text: 'Reminder emails', link: '/event-reminder-emails' },
           { text: 'Sender settings', link: '/email-sender-settings' }
         ]

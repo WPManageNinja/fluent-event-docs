@@ -5,7 +5,7 @@ description: Understand how calendars group your events, how they relate to Flue
 
 # Calendars Overview
 
-A **calendar** holds events. Every event belongs to one calendar. You can create your own calendars, and FluentEvent also creates calendars for your FluentCommunity spaces. Open **FluentEvent** › **Calendars** to see them all.
+A **calendar** holds events. Every event belongs to one calendar. You can create your own calendars, and if you use FluentCommunity, FluentEvent also creates calendars for your spaces. Open **FluentEvent** › **Calendars** to see them all.
 
 ## Understanding Where Calendars Come From
 
@@ -21,7 +21,7 @@ If you delete a space in FluentCommunity, its calendar is not deleted. FluentEve
 
 The list groups your calendars under two headings: **Own calendars** and **FluentCommunity Spaces**. The community calendars are listed under **FluentCommunity Spaces**, with the FluentCommunity logo next to the heading.
 
-![The Calendars screen listing four own calendars and four FluentCommunity space calendars](/images/calendars/overview/1.-Calendars-List.webp)
+![The Calendars screen listing own calendars and FluentCommunity space calendars](/images/calendars/overview/1.-Calendars-List.webp)
 
 - **Status filters**: **All**, **Public**, **Private** and **Draft**, each with a count.
 - **Search calendars**: Type a name and press <kbd>Enter</kbd> to find a calendar.

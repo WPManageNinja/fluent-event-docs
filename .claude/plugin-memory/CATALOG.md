@@ -1,33 +1,36 @@
-# FluentEvent plugin catalog (v1.0.0)
+# FluentEvent plugin catalog (v1.4.0)
 
-Plugin (READ-ONLY): `~/Local Sites/test/app/public/wp-content/plugins/fluent-event`. Requires FluentCommunity.
-Last fully audited: 2026-11-12 (first full docs pass, 30 pages).
+Plugin (READ-ONLY): `~/Local Sites/test/app/public/wp-content/plugins/fluent-event`. FluentCommunity is optional.
+Last fully audited: 2026-12-17 (synced 1.0.0 → 1.4.0, 41 pages). Needs WordPress 6.9+, PHP 7.4+.
 
 ## Admin screens (route → doc page)
 
 | Route | Screen | Doc page |
 |---|---|---|
 | `/` | Dashboard | dashboard/admin-dashboard-and-guest-stats |
-| `/events` | Events list (All/Upcoming/Past, search, cards/timeline/calendar, filter) | events/manage-events-list-views |
-| `/events/new`, `/events/:id/edit` | Event form | events/create-an-event-from-the-admin, events/event-details-and-settings |
-| `/events/:id` | Detail: Overview, Description, Guests, Settings (danger zone) | events/edit-or-delete-an-event, guests/* |
+| `/events` | Events list (All/Upcoming/Past, search, cards/timeline/calendar, filter, side drawer) | events/manage-events-list-views |
+| `/events/new`, `/events/:id/edit`, clone | Event form | events/create-an-event-from-the-admin, events/event-details-and-settings, events/capacity-and-waitlist |
+| `/events/:id` | Detail: Overview, Description, Guests, Settings; Share, Edit, Clone | events/edit-or-delete-an-event, events/clone-and-share-an-event, guests/* |
+| `/venues` (WordPress sub-menu only) | Saved venues | events/manage-venues |
 | `/calendars*` | Calendars list/create/edit/detail | calendars/* |
-| `/settings/general` | Default view, disable view switch, landing pages, portal slug, email sender + footer | settings/general-settings, emails/email-sender-settings |
-| `/settings/email-notifications` | Confirmation, cancellation, reminders (max 5, minutes/hours/days, max 30 days) | emails/* |
-| Portal `/portal/events`, `/portal/create-new-event`, `/portal/space/<space>/event/<slug>` | FluentCommunity front end | community/*, events/create-an-event-from-the-community-composer |
+| `/settings/general` | Default view, view switch, public pages, email sender + footer | settings/general-settings, emails/email-sender-settings |
+| `/settings/email-notifications` | Confirmation, cancellation, waitlist, reminders | emails/* |
+| Portal `/portal/events`, `/portal/events/create`, `/portal/events/<slug>/edit`, `/portal/space/<space>/events/<slug>` | FluentCommunity front end | community/*, events/create-an-event-from-the-community-composer |
 
 ## Verified facts (code + live UI)
 
-- Entry types: `rsvp` (default), `open` (name + email, no login), `none`. Readme describes "Open" as no registration; the UI/code say otherwise. Docs follow the UI.
-- Event visibility: public, unlisted, private, draft. Calendar status: public, private, draft. Guest statuses: going (default), not_going, checked_in, cancelled. Seat statuses: going, checked_in.
-- Settings defaults: default view `timeline`, view switch allowed, landing pages `no`, portal slug `events` (`FLUENT_EVENT_PORTAL_SLUG` overrides). Emails all on; reminder default 24 hours.
-- Emails via `wp_mail` + Action Scheduler (group `fluent-event`). Not sent for draft events. Subjects: "You are registered for %s", "Your registration for %s is cancelled", "Reminder: %s is coming up".
-- Meeting link hidden until registered on rsvp/open ("Please register for the event to see the meeting link."); visible to all on `none`.
-- "You're registered" dialog with Google Calendar / Apple-Outlook (.ics) appears only after the Open-event Register form; RSVP shows a notification.
-- All REST routes require `manage_options` (admin) except member/visitor registration.
+- Entry types: `open` (default), `rsvp`, `none`. Venue types: in person (default), online, hybrid. Start time display: time left (default), countdown.
+- Event visibility: public, unlisted, private, draft. Calendar status: public, private, draft.
+- Guest statuses: going (default), not_going, checked_in, waitlisted, cancelled. Seats = going + checked_in. No automatic promotion from the waitlist; admins can exceed the capacity.
+- Guests answer Going / Not going; only admins cancel. A host-cancelled guest cannot register again. Visitors without an account cannot change their answer.
+- Times show in the viewer's browser timezone plus "Event local time" when it differs. New events default to the browser's timezone.
+- Emails via `wp_mail` + Action Scheduler: confirmation, cancellation, waitlist, reminder. All on by default, none for drafts. Admin changes email only when the box is ticked. Reminders: up to 5, 5 minutes to 30 days, default 24 hours, to Going and Checked In only.
+- Online URL hidden until Going on rsvp/open, for admins too on event pages; always in the admin overview.
+- Post type `fevent_event`; theme templates `single-fevent_event.php`, `archive-fevent_event.php`.
+- Community side: enabled in FluentCommunity (option `_fluent_event_settings`, route slug `events`); space tab and Upcoming Events widget are off by default.
 
-## Gaps / contradictions with readme
+## Gaps
 
-- Readme advertises "Team permissions" for editors/authors/contributors; no such UI exists and the policy checks `manage_options`. Docs page `settings/team-permissions` is titled "Who Can Manage Events" and states admin-only. Re-check on each release.
-- Not shipped: paid tickets, recurring events, member-created events, use without FluentCommunity.
-- Not screenshotted: the "You're registered" dialog and the Open-event confirmation (would create a guest record on the demo site).
+- Not shipped: paid tickets, recurring events, member-created events, team permissions (admin only). Re-check on each release.
+- Open on GitHub, not released as of 2026-12-17: activity log, registration window, privacy export/erase.
+- Not screenshotted: the "You're registered" window (would create a guest record).
