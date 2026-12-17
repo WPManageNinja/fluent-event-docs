@@ -12,13 +12,13 @@ When an event is posted in a space, it appears in the community feed like any ot
 ## Viewing an Event Post in the Feed
 
 - The post's author, time and the space it was posted in.
-- The **feed post** text the administrator wrote. If it was left empty, the event's title is used as the post text.
-- An event card with the date, the event name, the full date and time, and whether it is **Online** or **In person**.
+- The **Feed Post** text the administrator wrote. If it was left empty, the event's title is used as the post text.
+- An event card with the date, the event name, the full date and time, and whether it is **In Person**, **Online** or **Hybrid**.
 - The going count, for example "7 going", when the event shows it.
-- The RSVP button. Members see **Interested?** and choose **Going** or **Not going**. Visitors who are not logged in see **Log in to RSVP**, and Open events show **Register**.
+- The RSVP button. Members see **Interested?** and choose **Going** or **Not going**. Visitors who are not logged in see **Log in to RSVP**, and Open events show **Register**. A full event shows **Join waitlist** or **Event full**.
 
 ## Opening the Full Event Page
 
 Click the event to see the full event page with its description and details. See [RSVP to an event](/rsvp-to-an-event).
 
-Administrators create these posts from the admin or the portal. See [Create an event from the community portal](/create-an-event-from-the-community-composer).
+Administrators create these posts from the portal. Events created in the WordPress admin do not appear in the feed. See [Create an event from the community portal](/create-an-event-from-the-community-composer).
