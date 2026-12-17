@@ -23,7 +23,7 @@ The three icons next to the search box switch the view: **Cards**, **Timeline** 
 
 ### Using the Cards View
 
-Each event is a card with its cover image, date, calendar, status and place. An online event shows **Online**, and an in-person event shows **In person**. An event that runs for more than one day also shows how many days it lasts, for example "3 days".
+Each event is a card with its cover image, date, calendar, status and place. It also shows how many guests are going and whether the event is **Online**, **Hybrid** or **In Person**. An event that runs for more than one day also shows how many days it lasts, for example "3 days".
 
 Click a card to open a side panel with the event's details. Click **View Full Details** there to open the event page.
 
@@ -31,13 +31,13 @@ Click a card to open a side panel with the event's details. Click **View Full De
 
 ### Using the Timeline View
 
-Events are listed by date. Each shows its calendar, time, status, whether it is online or in person, and two buttons: **Manage Event** and **Edit Event**. Events posted from the community portal also show a link that opens their community post in a new tab.
+Events are listed by date. Each shows its calendar, time, status, venue type, and two buttons: **Manage Event** and **Edit Event**. Events posted from the community portal also show a link that opens their community post in a new tab.
 
 ![The Events screen in Timeline view](/images/events/list-views/2.-Timeline-View.webp)
 
 ### Using the Calendar View
 
-A month grid shows each event on its day. Use the **Month**, **Week** and **Day** buttons to change the range, the **Previous** and **Next** arrows to move, and **Today** to jump back to the current date.
+A month grid shows each event on its day. On a phone, tap a day to list its events. Use the **Month**, **Week** and **Day** buttons to change the range, the **Previous** and **Next** arrows to move, and **Today** to jump back to the current date.
 
 - A multi-day event appears on every day it covers, labeled **Day 1**, **Day 2** and so on.
 - When a day has more events than fit, the cell shows a **more** link with the number that are hidden.
@@ -57,7 +57,9 @@ Type in **Search events** to find an event by name. Click the funnel icon to ope
 
 - **Status**: **All**, **Public**, **Unlisted**, **Private** or **Draft**.
 - **Calendar**: Show events from one calendar. See [Calendars overview](/calendars-overview).
-- **Date range**: Set **From** and **To**, then click **Apply**. This filter is not available in the calendar view, which uses the month you are viewing.
+- **Date Range**: Set **From** and **To**. This filter is not available in the calendar view, which uses the month you are viewing.
+
+Click **Apply** to use the filters.
 
 Active filters appear as chips above the list. If nothing matches, the list shows **No events found**. Remove a chip to widen the results again.
 
@@ -67,6 +69,6 @@ Active filters appear as chips above the list. If nothing matches, the list show
 
 Click **Manage Event** to open the event's page with its guests, or **Edit Event** to change its details. See [Edit or delete an event](/edit-or-delete-an-event).
 
-Click anywhere else on a card, or on an event in the calendar view, to open a side panel called **Event Details**. It shows the cover image, the status, the calendar, the date and time in both timezones, the venue or meeting link and the description. Click **View Full Details** at the bottom to open the full event page.
+Click anywhere else on a card, or on an event in the calendar view, to open a side panel called **Event Details**. It shows the cover image, the status, the calendar, the date and time, the venue or online URL and the description. From here you can click **View Full Details** to open the full event page, or choose **Edit Event**, **Clone Event** or **Share**. See [Clone and share an event](/clone-and-share-an-event).
 
-![The Event Details side panel with the cover image, calendar, date, meeting link and the View Full Details button](/images/events/list-views/6.-Event-Side-Panel.webp)
+![The Event Details side panel with the cover image, calendar, date, venue and action buttons](/images/events/list-views/6.-Event-Side-Panel.webp)
